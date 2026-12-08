@@ -1,5 +1,8 @@
 ### Moore Vision   
-A method for encoding visual data, reducing the dimensionality to a 1D representation with consistant data size and spatial representation by utilizing [Moore Curves](https://en.wikipedia.org/wiki/Moore_curve).    
+A method for encoding visual data, reducing the dimensionality to a 1D representation with consistant data size and spatial representation by utilizing [Moore Curves](https://en.wikipedia.org/wiki/Moore_curve).  
+
+[PROJECT PAPER](https://drive.google.com/file/d/1HQxhPqCA5TXU0TCQ0Z8LxTADGyhhaI1y/view?usp=sharing)  
+
 ![Looking Around an Image](img/git/looking-around.gif)    
 ![Resolution Scaling](img/git/resolution.gif)    
    
